@@ -12,7 +12,7 @@ export function LandingPage(){
                     <li><a href="">Support</a></li>
                 </ul>
                 <div className="flex gap-[0.5rem]">
-                    <button><img className="w-[1.5rem] h-[1.5rem] sm:hidden" src="/public/hamburger-menu.png" alt="" /></button>
+                    <button><img className="w-[1.5rem] h-[1.5rem] sm:hidden" src="/hamburger-menu.png" alt="" /></button>
                     <span>|</span>
                     <a className="font-bold" href="">Login</a>
                 </div>
@@ -20,14 +20,14 @@ export function LandingPage(){
 
             {/* Section1 */}
             {/* HeroImg */}
-            <img className="h-[30rem] object-cover object-left sm:h-auto" src="/public/fairmont-banff-springs-hotel.webp" alt="Fairmont Banff Springs Hotel" />
+            <img className="h-[30rem] object-cover object-left sm:h-auto" src="/fairmont-banff-springs-hotel.webp" alt="Fairmont Banff Springs Hotel" />
 
             {/* Section2 */}
             <h1 className="m-[3rem] mx-auto w-[17.75rem] text-[1.75rem] font-extrabold text-center sm:my-[6rem] sm:mx-[10rem] sm:w-[35.5rem] sm:text-[3.5rem] sm:text-left ">Stay Overnight in a Haunted House... If You Dare.</h1>
             {/* LocationCard */}
             {/* 1 */}
             <div>
-                <img src="/public/oxford-castle&prison.jpg" alt="Oxford Castle & Prison" />
+                <img src="/oxford-castle&prison.jpg" alt="Oxford Castle & Prison" />
                 <div>
                     <h2>ENGLAND</h2>
                     <h2>Oxford Castle & Prison</h2>
