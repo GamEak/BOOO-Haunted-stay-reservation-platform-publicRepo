@@ -23,7 +23,7 @@ export function LandingPage(){
             <img className="h-[30rem] object-cover object-left sm:h-auto" src="/fairmont-banff-springs-hotel.webp" alt="Fairmont Banff Springs Hotel" />
 
             {/* Section2 */}
-            <h1 className="m-[3rem] mx-auto w-[17.75rem] text-[1.75rem] font-extrabold text-center sm:my-[6rem] sm:mx-[10rem] sm:w-[35.5rem] sm:text-[3.5rem] sm:text-left ">Stay Overnight in a Haunted House... If You Dare.</h1>
+            <h1 className="m-[3rem] mx-auto w-[17.75rem] text-[1.75rem] font-extrabold text-center sm:my-[6rem] sm:mx-[10rem] sm:w-[35.5rem] sm:text-[3.5rem] sm:text-left">Stay Overnight in a Haunted House... If You Dare.</h1>
             {/* LocationCard */}
             {/* 1 */}
             <div>
