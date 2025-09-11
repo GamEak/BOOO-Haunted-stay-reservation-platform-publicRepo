@@ -1,0 +1,122 @@
+{
+    "destinations": [
+        {
+            "name": "Oxford Malmaison Hotel",
+            "country": "England",
+            "address": "3 Oxford Castle, Oxford OX1 1AY, England",
+            "level": "👻👻👻",
+            "price": 230,
+            "image": "https://www.experienceoxfordshire.org/wp-content/uploads/2017/03/Capture-5.jpg",
+            "description": "description 1",
+            "createAt": "2025-08-16T18:10:10.321Z",
+            "id": "1"
+        },
+        {
+            "name": "The Stanley Hotel",
+            "country": "USA",
+            "address": "333 E Wonderview Ave, Estes Park, Colorado, USA",
+            "level": "👻👻👻👻",
+            "price": 300,
+            "image": "https://a-us.storyblok.com/f/1015624/1100x518/507f2e45c4/thestanleyhotel-exterior_orig.jpg/m/1600x900/",
+            "description": "description 2",
+            "createAt": "2025-08-17T00:23:12.655Z",
+            "id": "2"
+        },
+        {
+            "name": "Fairmont Banff Springs Hotel",
+            "country": "Canada",
+            "address": "405 Spray Ave, Banff, Alberta, Canada",
+            "level": "👻👻👻👻👻",
+            "price": 520,
+            "image": "https://pix8.agoda.net/hotelImages/21725525/0/eec0f1499ad60d139f9b26d1b3d80495.jpeg?ce=2&s=1024x",
+            "description": "description 3",
+            "createAt": "2025-08-17T04:51:09.973Z",
+            "id": "3"
+        },
+        {
+            "name": "Parador de Jaén",
+            "country": "Spain",
+            "address": "Castillo de Santa Catalina, Jaén, Spain",
+            "level": "👻👻👻",
+            "price": 200,
+            "image": "https://paradores.es/sites/default/files/galerias/castillo_Santa_Catalina_Parador_Jaen_2.jpg",
+            "description": "description 4",
+            "createAt": "2025-08-16T11:14:26.983Z",
+            "id": "4"
+        },
+        {
+            "name": "Château de Marçay",
+            "country": "France",
+            "address": "Rue du Château, 37500 Marçay, France",
+            "level": "👻👻👻",
+            "price": 220,
+            "image": "https://images2.bovpg.net/fw2x/media/1/2/1/3/6/213603.jpg",
+            "description": "description 5",
+            "createAt": "2025-08-16T16:09:52.312Z",
+            "id": "5"
+        },
+        {
+            "name": "Hotel Burchianti",
+            "country": "Italy",
+            "address": "Via del Giglio, 8, 50123 Firenze FI, Italy",
+            "level": "👻👻👻👻",
+            "price": 180,
+            "image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87947951.jpg?k=ae9ec61849cf7513c3b24548fa87c5ee204b1ed0b342f689437b71df428850e5&o=&s=1024x",
+            "description": "description 6",
+            "createAt": "2025-08-17T06:50:27.202Z",
+            "id": "6"
+        }
+    ],
+    "echos": [
+        {
+            "reviewer": "Miss Carla Wuckert",
+            "reviewerImage": "https://avatars.githubusercontent.com/u/62409270",
+            "propertyName": "Oxford Malmaison Hotel",
+            "propertyCountry": "England",
+            "score": 5,
+            "review": "Verus asporto adulatio tandem adicio ad. Corona celebrer stips defleo comes terra tergeo desidero conicio. Volaticus clibanus caput numquam versus speciosus commodo ipsa.\nSufficio thema deprecator caterva atavus est adopto excepturi. Ullam crebro vindico animus voluptas tamisium debeo agnosco depopulo avarus. Quibusdam illum paens laudantium supra quisquam.\nSpeculum auxilium cras ratione absens stabilis deprimo ventosus. Aestus arx dolor sapiente corrigo coma confugo clamo. Velit advoco termes cedo repellendus sto toties.",
+            "date": "2025-08-17T04:12:36.945Z",
+            "id": "1"
+        },
+        {
+            "reviewer": "Lydia Ernser",
+            "reviewerImage": "https://avatars.githubusercontent.com/u/9308499",
+            "propertyName": "The Stanley Hotel",
+            "propertyCountry": "USA",
+            "score": 3,
+            "review": "Usus autem quas perspiciatis nam voveo coruscus. Vulnus cruciamentum denuncio vomer statua bestia maiores colligo considero celebrer. Despecto vulticulus terreo tamisium blandior adsuesco cubicularis. Debilito antiquus synagoga capio rerum vitium approbo bardus super ars.",
+            "date": "2025-08-17T06:53:55.654Z",
+            "id": "2"
+        },
+        {
+            "reviewer": "Angelina Harvey",
+            "reviewerImage": "https://avatars.githubusercontent.com/u/15079661",
+            "propertyName": "Fairmont Banff Springs Hotel",
+            "propertyCountry": "Canada",
+            "score": 5,
+            "review": "Vilitas aeneus aut paens bonus crinis tutamen. Benigne argentum sponte natus nostrum unus considero vicissitudo tactus vero. Vere sollicito dolores vigilo ex corpus capio tutis sumptus degero.",
+            "date": "2025-08-17T01:53:42.244Z",
+            "id": "3"
+        },
+        {
+            "reviewer": "Simon Mohr",
+            "reviewerImage": "https://avatars.githubusercontent.com/u/55337466",
+            "propertyName": "Parador de Jaén",
+            "propertyCountry": "Spain",
+            "score": 4,
+            "review": "Dolor animadverto decerno terminatio repellat ater sulum super. Victoria recusandae tutis animi dolor voluptatum. Cruciamentum quas abduco colo.",
+            "date": "2025-08-17T05:37:12.728Z",
+            "id": "4"
+        },
+        {
+            "reviewer": "Kelley Jakubowski",
+            "reviewerImage": "https://avatars.githubusercontent.com/u/54784611",
+            "propertyName": "Château de Marçay",
+            "propertyCountry": "France",
+            "score": 2,
+            "review": "Aetas pauper advoco voco censura vinco. Agnosco despecto vallum succurro aer accendo templum victoria. Aedificium creber caute ter.",
+            "date": "2025-08-17T02:10:29.583Z",
+            "id": "5"
+        }
+    ]
+}
