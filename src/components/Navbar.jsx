@@ -7,7 +7,8 @@ export function Navbar(){
     return(
         <div>
             {/* Navbar */}
-            <nav className="m-[1.5rem] flex justify-between items-center lg:mx-[10rem]">
+            <nav className="z-50 fixed w-full bg-white">
+                <div className="m-[1.5rem] flex justify-between items-center lg:mx-[10rem]">
                 <Link to="/"><h2 className="font-[Inter] text-[2.5rem] font-extrabold">BOOO!</h2></Link>
                 <ul className="hidden lg:flex gap-[1.5rem] font-bold">
                     <li><Link to="/">Home</Link></li>
@@ -35,10 +36,11 @@ export function Navbar(){
                     <span>|</span>
                     <Link to="/login" className="font-bold">Login</Link>
                 </div>
+                </div>
             </nav>
 
             {/* Body */}
-            <div><Outlet /></div>
+            <div className="pt-[6.75rem]"><Outlet /></div>
         </div>
     )
 }

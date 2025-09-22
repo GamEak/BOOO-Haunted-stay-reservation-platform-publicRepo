@@ -6,8 +6,14 @@
             "address": "3 Oxford Castle, Oxford OX1 1AY, England",
             "level": "👻👻👻",
             "price": 230,
-            "image": "https://www.experienceoxfordshire.org/wp-content/uploads/2017/03/Capture-5.jpg",
-            "description": "description 1",
+            "images": [
+                "https://www.experienceoxfordshire.org/wp-content/uploads/2017/03/Capture-5.jpg",
+                "https://www.malmaison.com/media/2x4fxjm2/mal-oxford-club-cell-room-2.jpg?width=1440&height=720&format=webp&v=1da3430f59c0b90",
+                "https://malmaison.hotels-in-oxford.co.uk/data/Pics/OriginalPhoto/7718/771852/771852367/malmaison-hotel-oxford-pic-63.JPEG",
+                "https://www.offpeakluxury.com/db_library/malmaison-oxford/1024x768_J2VRG_59367the-visitors-room36534200933o.jpg",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/90399098.jpg?k=bf85ec16d0f33b1abcdad2a5c87de88c74111bb7a0eefe5045ff531802a34bc0&o=&s=1024x"
+            ],
+            "description": "**Oxford Malmaison Hotel – A Luxurious Stay Filled with History and Haunting Legends**\n\n**Oxford Malmaison Hotel** is located in the heart of Oxford, England. **Oxford Malmaison** is not just an ordinary hotel, but a truly unique destination that combines centuries of history, luxury, and a mysterious charm. The building was once part of **Oxford Castle & Prison**, which served both as a castle and an old prison. Constructed between the 18th and 19th centuries, it was used to imprison convicts and protect the city of Oxford, leaving every corner of the hotel steeped in fascinating traces of the past.\n\nWhen **Oxford Malmaison** was renovated into a boutique hotel, modern luxury was carefully integrated with its Victorian-era structures. The building still retains its red brick walls, ancient windows, and the original prison architecture, allowing guests to immerse themselves in the authentic atmosphere of the castle and prison. Some rooms even feature old prison cells that have been transformed into cozy resting areas, making you feel as though you are staying inside living history.\n\nBut **Oxford Malmaison** is not only about beauty and history—it is also a place filled with mystery and chilling legends. Stories tell of the spirits of former prisoners and wardens who still linger within the hotel walls. Guests have reported hearing footsteps, whispers in the dead of night, or even seeing shadowy figures roaming the corridors. These experiences don’t just send shivers down your spine—they add a thrilling allure to a stay unlike any other.\n\nFor history lovers and curious explorers, the **Oxford Castle & Prison tours** allow visitors to explore preserved sections of the old castle and prison. You can wander through the ancient halls, see the old prison blocks, and learn about the stories of inmates and local legends.\n\nWhether you’re seeking luxury within history and mystery, or a spine-tingling adventure inside an ancient castle and prison, **Oxford Malmaison** is the destination where you’ll experience something truly unique. Every night is a journey back in time, and every corner is a story waiting to be discovered.\n\nBook your stay today, and embrace the perfect blend of luxury, history, and mystery at **Oxford Malmaison Hotel**—an unforgettable stay that excites and enchants with the legacy of England’s past.",
             "createAt": "2025-08-16T18:10:10.321Z",
             "id": "1"
         },
@@ -17,8 +23,14 @@
             "address": "333 E Wonderview Ave, Estes Park, Colorado, USA",
             "level": "👻👻👻👻",
             "price": 300,
-            "image": "https://a-us.storyblok.com/f/1015624/1100x518/507f2e45c4/thestanleyhotel-exterior_orig.jpg/m/1600x900/",
-            "description": "description 2",
+            "images": [
+                "https://a-us.storyblok.com/f/1015624/1100x518/507f2e45c4/thestanleyhotel-exterior_orig.jpg/m/1600x900/",
+                "https://image-tc.galaxy.tf/wijpeg-awi591qrxhoo3ks81xky15509/staircase1-1-orig.jpg?width=1200",
+                "https://image-tc.galaxy.tf/wijpeg-1t6w4qzc83a831th8tx9ip4ux/lodge-lobby-orig.jpg?width=1200",
+                "https://image-tc.galaxy.tf/wijpeg-90ps9i2rezgyluwx8ymhpqit6/lodge-king-1-orig.jpg?width=1200",
+                "https://image-tc.galaxy.tf/wijpeg-7xukyayah3t8ud4pru2mlpswp/20120418-stanley-010v2-2-orig.jpg?width=360&height=300"
+            ],
+            "description": "**The Stanley Hotel – The Inspiration Behind *The Shining***\n\n**The Stanley Hotel** is nestled amidst the breathtaking scenery of Estes Park, Colorado, USA. Built in 1909 by F. O. Stanley—the co-inventor of the stereoscopic camera and founder of the Stanley Steamer steam-powered car—**The Stanley Hotel** was envisioned as a luxury mountain resort, offering guests both elegance and comfort in a magnificent natural setting.\n\nThe fame of **The Stanley Hotel** does not come only from its grandeur but also from its chilling reputation. In October 1974, Stephen King stayed at the hotel, and the eerie silence and haunting atmosphere inspired him to write his classic novel *The Shining*. Since then, the hotel has been forever linked with supernatural tales and ghostly legends.\n\nMany guests have reported strange experiences during their stay: the sound of footsteps echoing in the halls, doors that mysteriously open and close, unsettling shadows, or even the laughter of unseen children from empty rooms. Some visitors describe the unnerving sensation of being watched. These haunting encounters have cemented **The Stanley Hotel** as one of the most famously haunted hotels in the United States.\n\nDespite its spine-tingling legends, the hotel offers world-class amenities, including luxurious rooms, a stylish bar, fine dining restaurants, and spectacular mountain views. Guests can stroll around the grounds, soak in the natural beauty, and even join the hotel’s own ghost tours to discover the chilling stories behind its haunted halls.\n\nWhether you seek a lavish retreat or a thrilling paranormal adventure, **The Stanley Hotel** promises an experience unlike any other. Every night is a journey through time, and every hall holds a story waiting to be uncovered.\n\nBook your stay today and immerse yourself in the elegance, mystery, and supernatural allure of **The Stanley Hotel**—a destination that will leave you both thrilled and enchanted by its haunted history.",
             "createAt": "2025-08-17T00:23:12.655Z",
             "id": "2"
         },
@@ -28,8 +40,14 @@
             "address": "405 Spray Ave, Banff, Alberta, Canada",
             "level": "👻👻👻👻👻",
             "price": 520,
-            "image": "https://pix8.agoda.net/hotelImages/21725525/0/eec0f1499ad60d139f9b26d1b3d80495.jpeg?ce=2&s=1024x",
-            "description": "description 3",
+            "images": [
+                "https://pix8.agoda.net/hotelImages/21725525/0/eec0f1499ad60d139f9b26d1b3d80495.jpeg?ce=2&s=1024x",
+                "https://images.trvl-media.com/lodging/65000000/64580000/64577200/64577139/50979da5.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/426686382.jpg?k=487e838a07b1ea22d274f18b6af97505a07d3cdde701f8c78f90a3accf4316ba&o=&s=1024x",
+                "https://pix8.agoda.net/hotelImages/21725525/0/e32e86594d00e3314944475f3095e03e.jpeg?ce=2&s=1024x",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/713048564.jpg?k=5f1d2d55656e82bf85972f24b5afdc669d8179d730a72ae5f5f849cebd4d76db&o=&s=1024x"
+            ],
+            "description": "**Fairmont Banff Springs Hotel – The Enchanting Castle of the Rockies with Haunting Legends**\n\n**Fairmont Banff Springs Hotel** rises proudly in the heart of Banff National Park, Alberta, Canada. Often called *The Castle in the Rockies*, **Fairmont Banff Springs Hotel** is a Scottish Baronial-style luxury hotel built in 1888 by the Canadian Pacific Railway. It was designed to welcome travelers during the golden age of railway tourism and to draw visitors from around the world to the breathtaking majesty of the Rocky Mountains.\n\nThe grand architecture resembles a European castle, blending intricate design with the stunning backdrop of mountains and forests, making it one of Canada’s most iconic landmarks. Yet, behind this beauty lie chilling tales that have been remembered for generations.\n\nOne of the most famous legends is that of the ghostly bride in white. On her wedding day, she tragically fell to her death on the grand staircase. Guests and staff have since reported sightings of her wandering the staircase and ballroom, as if still waiting for a dance that will never come.\n\nAnother enduring tale is that of Sam the Bellman, a devoted hotel porter who loved his work so much that even after his passing, he is said to return. Guests have claimed that a bellman in vintage uniform helped them with their luggage—only for him to vanish the moment they turned to thank him.\n\nDespite its ghostly legends, **Fairmont Banff Springs Hotel** remains a global symbol of luxury and hospitality. Guests can indulge in lavish rooms, fine dining restaurants, a championship golf course, and world-class spa facilities. Outdoor adventures abound as well, from hiking and skiing to simply taking in the awe-inspiring mountain views.\n\nWhether you seek a luxurious escape amidst magnificent nature or a spine-chilling encounter with legendary ghosts, **Fairmont Banff Springs Hotel** offers it all—history, thrill, and hauntingly unforgettable moments in one remarkable destination.\n\nBook your stay today and experience the timeless allure of the Rockies’ most enchanting castle, where history and mystery lie side by side, waiting for you to discover them.",
             "createAt": "2025-08-17T04:51:09.973Z",
             "id": "3"
         },
@@ -39,8 +57,14 @@
             "address": "Castillo de Santa Catalina, Jaén, Spain",
             "level": "👻👻👻",
             "price": 200,
-            "image": "https://paradores.es/sites/default/files/galerias/castillo_Santa_Catalina_Parador_Jaen_2.jpg",
-            "description": "description 4",
+            "images": [
+                "https://paradores.es/sites/default/files/galerias/castillo_Santa_Catalina_Parador_Jaen_2.jpg",
+                "https://paradores.es/sites/default/files/galerias/jaen_int_18.jpg",
+                "https://paradores.es/sites/default/files/galerias/jaen_hab_3.jpg",
+                "https://paradores.es/sites/default/files/galerias/jaen_ext_1.jpg",
+                "https://paradores.es/sites/default/files/galerias/jaen_salones_7.jpg"
+            ],
+            "description": "**Parador de Jaén – The Legend of the Sorrowful Princess**\n\nPerched high on Santa Catalina Hill in the city of Jaén, Spain, the **Parador de Jaén** is a luxurious hotel transformed from an ancient fortress with a history spanning over a thousand years. Originally built in the 8th century by the Moors, it later came under the control of Christian forces during the Middle Ages. Its architecture still preserves the majestic blend of Gothic and Arab influences—with towering stone walls, powerful battlements, and elegant vaulted ceilings that whisper stories of the past.\n\nBut beyond its historical grandeur lies a tale of tragedy and mystery—the legend of the Sorrowful Princess. It is said that she fell in love with a young man who was an enemy of her royal family. When their forbidden love was discovered, it ended in catastrophe. The princess died of grief, and ever since, some guests claim to hear her sobbing through the night, while others report seeing her ghostly figure in ancient dress wandering the castle halls, her eyes filled with sorrow as if still searching for the love she lost.\n\nAlongside its haunting legends, the **Parador de Jaén** offers guests a refined experience with luxurious rooms blending classic charm and modern comfort, a restaurant serving exquisite local cuisine, and breathtaking views of Jaén city and the endless olive groves stretching beyond the horizon.\n\nBook your stay today and immerse yourself in the splendor of history and the mystery of legend—an experience that will remain etched in both your heart and imagination forever.",
             "createAt": "2025-08-16T11:14:26.983Z",
             "id": "4"
         },
@@ -50,8 +74,14 @@
             "address": "Rue du Château, 37500 Marçay, France",
             "level": "👻👻👻",
             "price": 220,
-            "image": "https://images2.bovpg.net/fw2x/media/1/2/1/3/6/213603.jpg",
-            "description": "description 5",
+            "images": [
+                "https://images2.bovpg.net/fw2x/media/1/2/1/3/6/213603.jpg",
+                "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTE0NTAxNTU5OTA4Nzk0MzQ2Nw%3D%3D/original/9893557e-f800-40a7-b48f-9065d2310e21.jpeg?im_w=1440",
+                "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTE0NTAxNTU5OTA4Nzk0MzQ2Nw%3D%3D/original/463ba83c-1471-4434-b3ab-c61c12bd0b13.jpeg?im_w=1440",
+                "https://images2.bovpg.net/fw2x/media/1/2/4/6/7/246779.jpg",
+                "https://pix8.agoda.net/hotelImages/710/71096/71096_16042116260041685711.jpg?ca=6&ce=1&s=1024x"
+            ],
+            "description": "**Château de Marçay – The Castle of Witches and Forbidden Legends**\n\nNestled in the picturesque Loire Valley of France, the **Château de Marçay** is a historic stone castle dating back to the 15th century. Restored in later centuries and now transformed into a luxurious hotel, the château is surrounded by vineyards, lush gardens, and the serene beauty of the French countryside. Beyond its timeless architecture and elegant comforts, it carries with it an air of mystery and haunting legends.\n\nOne of the most chilling tales is the legend of the witch of Marçay. According to local lore, a young woman who once lived within the castle walls was accused of witchcraft centuries ago. Brutally executed, her spirit is said to linger still. Guests have reported sightings of a woman in a flowing white gown, wandering the halls at night, while others claim to have heard the faint sound of a piano playing in the music room—though no one was there. To this day, many believe she roams the château, eternally bound by sorrow and the injustice she endured.\n\nYet alongside its eerie tales, the **Château de Marçay** provides guests with the finest hospitality. The château offers sumptuous rooms blending historic charm with modern amenities, a gourmet restaurant serving exquisite French cuisine, fine wines from the region, and an inviting outdoor pool framed by rolling green landscapes.\n\nBook your stay today and experience the enchantment of the **Château de Marçay**—where beauty, history, and the supernatural intertwine, offering you both unforgettable luxury and a brush with legend.",
             "createAt": "2025-08-16T16:09:52.312Z",
             "id": "5"
         },
@@ -61,8 +91,14 @@
             "address": "Via del Giglio, 8, 50123 Firenze FI, Italy",
             "level": "👻👻👻👻",
             "price": 180,
-            "image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87947951.jpg?k=ae9ec61849cf7513c3b24548fa87c5ee204b1ed0b342f689437b71df428850e5&o=&s=1024x",
-            "description": "description 6",
+            "images": [
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87947951.jpg?k=ae9ec61849cf7513c3b24548fa87c5ee204b1ed0b342f689437b71df428850e5&o=&s=1024x",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87945108.jpg?k=b5254ab82a58dcf964261267365e5e44151d25a74613ce5943401dbde7a160e7&o=&s=1024x",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87946589.jpg?k=01873158a81dc23d56ff1a0c63c94e2df5ed4cc966b7edb14955d2deb092d6f7&o=&s=1024x",
+                "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/87936727.jpg?k=78327ebdd496a2db0403173de026377b55e01524193770b114f7c3e86df5de76&o=&s=1024x",
+                "https://media.timeout.com/images/105822929/1920/1080/image.webp"
+            ],
+            "description": "**Hotel Burchianti – The Haunted Elegance of Florence**\n\nIn the heart of Florence, where timeless beauty meets chilling legends, stands **Hotel Burchianti**. Once the noble residence of the Castiglioni family, this boutique hotel was transformed in the early 20th century by the Burchianti sisters. Within its walls, the grandeur of Florence still lingers—stone staircases, ornate halls, and delicately painted frescoed ceilings invite guests to step back into another era.\n\nYet beyond its elegance lies an unsettling reputation: **Hotel Burchianti** is considered one of the most haunted hotels in Italy. Guests often speak of ghostly laughter echoing down the corridors, the sound of children running unseen, or fleeting glimpses of an old woman knitting in a chair—only to vanish when looked at twice. Even the spectral figure of a maid in antique dress is said to roam the halls, forever bound to her past duties.\n\nMost infamous of all is the Fresco Room, where **Mussolini** himself once stayed. Here, many visitors recount chilling drafts as though someone were breathing down their necks, whispers in the silence of the night, and translucent figures drifting across the room.\n\nDespite these eerie tales, **Hotel Burchianti** continues to enchant with its unique blend of historic charm and supernatural mystery. Each room combines vintage style with modern comfort, and the hotel’s central location places Florence’s iconic landmarks—the Duomo and the Uffizi Gallery—just steps away.\n\nFor those who dare, a stay here is not just accommodation, but an unforgettable journey through elegance, history, and the spectral whispers of the past.",
             "createAt": "2025-08-17T06:50:27.202Z",
             "id": "6"
         }

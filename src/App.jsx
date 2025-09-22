@@ -5,6 +5,7 @@ import { Destinations } from "./views/Destinations";
 import { Echoes } from "./views/Echoes";
 import { Support } from "./views/Support";
 import { Login } from "./components/Login";
+import { DestinationDetails } from "./views/DestinationDetails";
 
 const router=createBrowserRouter([{
     path: "/",
@@ -23,6 +24,10 @@ const router=createBrowserRouter([{
         {
             path: "/destinations",
             element: <Destinations />
+        },
+        {
+            path: "/destinations/:country/:name",
+            element: <DestinationDetails />
         },
         {
             path: "/echoes",

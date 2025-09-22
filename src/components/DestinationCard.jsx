@@ -25,6 +25,9 @@ export function DestinationCard(){
 
     useEffect(()=>{fetchDestinations()},[])
 
+    // URL Slug
+    const slug=(text)=>{return text.toLowerCase().trim().split(" ").join("-")}
+
     // Scroll Left-Right
     const scroll=(direction)=>{
         if(scrollRef.current){
@@ -38,8 +41,8 @@ export function DestinationCard(){
             {loading? <h3>Loading⌛...</h3>:null}
             <div ref={scrollRef} className="ml-[2.5rem] pb-[1rem] flex gap-5 overflow-x-hidden lg:ml-[10rem]">
                 {destinations.map((destination)=>(
-                    <Link key={destination.id} to={`/destinations/${destination.country}/${destination.name}`} className="w-[12.5rem] flex-shrink-0 rounded-xl shadow-[5px_5px_10px_rgba(0,0,0,0.25)] lg:w-[15.5rem]">
-                        <img src={destination.image} alt={destination.name} className="w-[12.5rem] h-[12.5rem] object-cover object-center rounded-t-xl lg:w-[15.5rem] lg:h-[15.5rem]" />
+                    <Link key={destination.id} to={`/destinations/${slug(destination.country)}/${slug(destination.name)}`} className="w-[12.5rem] flex-shrink-0 rounded-xl shadow-[5px_5px_10px_rgba(0,0,0,0.25)] lg:w-[15.5rem]">
+                        <img src={destination.images[0]} alt={destination.name} className="w-[12.5rem] h-[12.5rem] object-cover object-center rounded-t-xl lg:w-[15.5rem] lg:h-[15.5rem]" />
                         <div className="m-[1.25rem] lg:m-[1.75rem]">
                             <h2 className="text-[1.25rem] font-extrabold lg:text-[1.75rem]">{destination.country}</h2>
                             <p className="pt-[0.25rem]">Level: {destination.level}</p>
