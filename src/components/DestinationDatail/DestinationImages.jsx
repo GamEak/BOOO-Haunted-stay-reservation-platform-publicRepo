@@ -2,7 +2,8 @@ import axios from "axios";
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 
-const Api = "http://localhost:3001/destinations";
+const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/destinations"
+// const Api = "http://localhost:3001/destinations";
 
 export function DestinationImages() {
   const [destinations, setDestinations] = useState([]);

@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown"
 
-const Api = "http://localhost:3001/destinations";
+const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/destinations"
+// const Api = "http://localhost:3001/destinations";
 
 export function DestinationDetail() {
   const [destinations, setDestinations] = useState([]);
@@ -45,4 +46,3 @@ export function DestinationDetail() {
     </div>
   );
 }
-.5

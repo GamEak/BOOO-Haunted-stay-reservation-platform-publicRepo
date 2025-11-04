@@ -6,11 +6,11 @@ export function DestinationDetails() {
   return (
     <div>
       {/* Section1 */}
-      <DestinationImages />
+      <DestinationImages /> {/* ยังไม่ได้ทำปุ่มสำหรับกดเลือกรูป ! */}
 
       {/* Section2 */}
       <div className="flex flex-col justify-between lg:flex-row">
-        <BookingForm />
+        <BookingForm /> {/* แก้ Logic จองห้องพักต่อ สามารถลบจน.ห้องได้ ทั้งที่คนเกินกว่าที่ห้องกำหนดให้เข้าพัก ! */}
         <DestinationDetail />
       </div>
 

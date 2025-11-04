@@ -3,8 +3,8 @@ import { MoveLeft, MoveRight } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 import { Link } from "react-router-dom"
 
-// const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/echoes"
-const Api="http://localhost:3001/echos"
+const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/echoes"
+// const Api="http://localhost:3001/echos"
 
 export function EchoesCard(){
     const[echoes,setEchoes]=useState([])

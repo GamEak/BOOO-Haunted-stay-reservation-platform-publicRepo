@@ -3,8 +3,8 @@ import { MoveLeft, MoveRight } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 import { Link } from "react-router-dom"
 
-// const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/destinations"
-const Api="http://localhost:3001/destinations"
+const Api="https://68996ee5fed141b96b9f7a90.mockapi.io/gameak/destinations"
+// const Api="http://localhost:3001/destinations"
 
 export function DestinationCard(){
     const[destinations, setDestinations]=useState([])
